@@ -113,17 +113,6 @@ static inline int st_read_key(void) {
 
 #else // POSIX
 
-static inline char *st_strdup(const char *s)
-{
-	size_t len = strlen(s) + 1;
-	char *p = malloc(len);
-
-	if (p)
-		memcpy(p, s, len);
-
-	return p;
-}
-
 // Unnessecary step on POSIX
 static inline void st_enable_ansi(void) {
     
@@ -163,6 +152,17 @@ static inline int st_read_key(void) {
 }
 
 #endif
+
+static inline char *st_strdup(const char *s)
+{
+	size_t len = strlen(s) + 1;
+	char *p = malloc(len);
+
+	if (p)
+		memcpy(p, s, len);
+
+	return p;
+}
 
 // ACTION ARRAY
 
