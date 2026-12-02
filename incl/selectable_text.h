@@ -71,6 +71,7 @@ typedef struct selectable_text {
 } selectable_text_t;
 
 // PUBLIC API
+
 static inline int st_load_fmt_string(
     const char *fmt,
     selectable_text_t *txt
